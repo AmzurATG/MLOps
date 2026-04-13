@@ -30,7 +30,7 @@ dependencies = [
     
     # Data Infrastructure
     "lakefs-sdk>=1.71.0",
-    "trino>=0.328.0",
+    "trino>=0.337.0",
     "boto3>=1.35.36",
     "pyiceberg[pyarrow,duckdb]>=0.8.1",
     "pynessie>=0.67.0",
@@ -42,8 +42,8 @@ dependencies = [
     "sqlalchemy>=2.0.0",
     
     # Data Processing
-    "pandas>=2.2.0",  # pandas 2.2+ supports numpy 2.x
-    "pyarrow==17.0.0",
+    "pandas>=2.3.3",  # pandas 2.2+ supports numpy 2.x
+    "pyarrow==21.0.0",
     "duckdb==0.10.0",
     
     # API & Requests
